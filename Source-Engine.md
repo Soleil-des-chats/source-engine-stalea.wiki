@@ -22,7 +22,7 @@ This page walks you through building the engine on Linux, Windows, macOS, BSD, a
 **Preparing**
 1. Install `git` and clone the repository:
    ```bash
-   git clone --recursive --depth 1 https://github.com/nillerusr/source-engine
+   git clone --recursive --depth 1 https://github.com/soleil-des-chats/source-engine-staela
    ```
    - `--recursive` initializes and updates submodules on clone.
    - `--depth 1` fetches only the latest commit, keeping the clone fast and small.
